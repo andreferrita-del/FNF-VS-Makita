@@ -1,0 +1,26 @@
+{
+  "image": "Makita",
+  "scale": 0.5,
+  "flipX": false,
+  "antialiasing": true,
+  "position": [
+    30,
+    140
+  ],
+  "cameraPosition": [
+    -30,
+    100
+  ],
+  "singDuration": 6.1,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Makita idle dance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0,
+      "offsetY": 0
+    }
+  ]
+}
