@@ -1,8 +1,8 @@
 
 <?xml version="1.0" encoding="utf-8"?>
 <project>
-    <app title="Saxe Engine" file="SaxeEngine"
-         package="com.saxengine.game"
+    <app title="FNF' Makita" file="FNF' Makita"
+         package="com.makita.fnf"
          path="export"
          version="0.0.5" company="Saxe Engine" />
 
