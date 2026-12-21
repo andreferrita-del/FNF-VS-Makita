@@ -9,7 +9,7 @@
   "hideStoryMode": false,
   "hideFreeplay": false,
   "hiddenUntilUnlocked": false,
-  "difficulties": ["Hard"],
+  "difficulties": ["Normal"],
   "freeplayColor": "#9271FD",
   "weekCharacters": ["", "", ""],
   "songs": [
