@@ -1,0 +1,30 @@
+{
+  "name": "makita",
+  "cameraZoom": 1,
+  "background": "",
+  "objects": [
+    {
+      "name": "makita",
+      "image": "makita",
+      "x": -600,
+      "y": -300,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 770,
+    "y": 100
+  },
+  "opponent": {
+    "x": 100,
+    "y": 100
+  },
+  "girlfriend": {
+    "x": 400,
+    "y": 130
+  }
+}
