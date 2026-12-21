@@ -4,7 +4,7 @@
     <app title="FNF' Makita" file="FNF' Makita"
          package="com.makita.fnf"
          path="export"
-         version="0.0.5" company="Saxe Engine" />
+         version="0.1.0" company="Saxe Engine" />
 
     <meta title="FNF' Makita"
           description="HaxeFlixel rhythm game engine" />
