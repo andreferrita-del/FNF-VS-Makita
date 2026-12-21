@@ -1,0 +1,32 @@
+
+{
+  "id": "Makita",
+  "name": "Makita: os caras estao no teto",
+  "storyName": "os cara tao no teto mano",
+  "weekBackground": "makita",
+  "unlockAfter": "tutorial",
+  "startUnlocked": true,
+  "hideStoryMode": false,
+  "hideFreeplay": false,
+  "hiddenUntilUnlocked": false,
+  "difficulties": ["Normal"],
+  "freeplayColor": "#9271FD",
+  "weekCharacters": ["", "", ""],
+  "songs": [
+    {
+      "name": "Makita",
+      "character": "Makita",
+      "color": "#508C9B"
+    },
+    {
+      "name": "teto",
+      "character": "makita",
+      "color": "#508C9B"
+    },
+    {
+      "name": "roubaram-a-makita",
+      "character": "makita",
+      "color": "#508C9B"
+    }
+  ]
+}
