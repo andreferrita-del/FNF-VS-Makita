@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Makita.png">
+<SubTexture name="Makita idle dance0000" x="0" y="0" width="766" height="685" frameX="-34" frameY="-70" frameWidth="800" frameHeight="800" />
+</TextureAtlas>
